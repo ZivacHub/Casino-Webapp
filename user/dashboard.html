@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="hr">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title> Kasino - Nadzorna ploča
+</title>
+<meta name="title" Content="Kasino - Dashboard">
+    <meta name="description" content="deskripcija">
+    <meta name="keywords" content="kasino">
+    <link rel="shortcut icon" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/logoIcon/favicon.png" type="image/x-icon">
+
+    
+    <link rel="apple-touch-icon" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/logoIcon/logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Kasino - Dashboard">
+    
+    <meta itemprop="name" content="Kasino - Dashboard">
+    <meta itemprop="description" content="">
+    <meta itemprop="image" content="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/seo/60dacca1d67ff1624951969.jpg">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="deskripcija">
+    <meta property="og:description" content="deskripcija">
+    <meta property="og:image" content="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/seo/60dacca1d67ff1624951969.jpg"/>
+    <meta property="og:image:type" content="image/jpg" />
+        <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="315" />
+    <meta property="og:url" content="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/dashboard.html">
+    
+    <meta name="twitter:card" content="summary_large_image">
+
+<!-- bootstrap 5  -->
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/lib/bootstrap.min.css">
+    <!-- fontawesome 5  -->
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/all.min.css">
+    <!-- lineawesome font -->
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/line-awesome.min.css">
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/font-awesome.min.css">
+    <!-- slick slider css -->
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/lib/slick.css">
+    <!-- main css -->
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/main.css">
+
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/bootstrap-fileinput.css">
+    <link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/custom.css">
+
+    <link rel="stylesheet"
+          href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/css/color.php?color=&amp;secondColor=">
+
+    
+    </head>
+<body>
+
+<!-- preloader start -->
+<div class="preloader">
+    <div class="preloader__container">
+        <div class="preloader__box">
+            <img src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/images/elements/casino-board.png" alt="image">
+        </div>
+        <div class="preloader__roller">
+            <img src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/images/elements/round-roller.png" alt="image">
+        </div>
+    </div>
+</div>
+<!-- preloader end -->
+
+<!-- header-section start  -->
+<header class="header">
+    <div class="header__bottom">
+        <div class="container-fluid px-lg-5">
+            <nav class="navbar navbar-expand-xl p-0 align-items-center">
+                <a class="site-logo site-title" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/dashboard.html"><img
+                        src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/logoIcon/logo.png" alt="logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="menu-toggle"></span>
+                </button>
+                <div class="collapse navbar-collapse mt-lg-0 mt-3" id="navbarSupportedContent">
+                    <ul class="navbar-nav main-menu me-auto">
+                                                    <li><a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/dashboard.html">Nadzorna ploča</a></li>
+                            <li class="menu_has_children">
+                                <a href="#">Uplata</a>
+                                <ul class="sub-menu">
+                                    <li><a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/depozit.html">Uplati sada</a></li>
+                                </ul>
+                            </li>
+                            <li class="menu_has_children">
+                                <a href="#">Kupi</a>
+                                <ul class="sub-menu">
+                                    <li><a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/pozivnica.html">Pozivnicu</a></li>
+									<li><a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/kupljene pozivnice.html">Kupljene Pozivnice</a></li>
+                                    
+                                </ul>
+                            </li>
+
+                            <li class="menu_has_children">
+                                <a href="#">Profil</a>
+                                <ul class="sub-menu">
+                                    <li><a href="#">Profil</a></li>
+                                </ul>
+                            </li>
+                                            </ul>
+                    <div class="nav-right" style="margin-right: -30px;">
+                                                    <a href="javascript:void(0)" id="Saldo" class="btn btn-sm btn--base btn--custom me-3 px-3">Saldo: $0</a>
+                            <a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/index.html" class="btn btn-sm btn--base btn--custom me-3 px-3">Odjava</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div><!-- header__bottom end -->
+</header>
+<!-- header-section end  -->
+
+<div class="main-wrapper">
+
+    <!-- inner hero start -->
+<section class="inner-hero bg_img overlay--one" style="background-image: url('file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/frontend/breadcrumb/60b3245de4ff31622352989.jpg');">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 text-center">
+                <h2 class="page-title text-white">Nadzorna ploča</h2>
+                <ul class="page-breadcrumb justify-content-center">
+                    <li><a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/dashboard.html">Home</a></li>
+                    <li>Nadzorna ploča</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- inner hero end -->
+
+        <!-- game section start -->
+<section class="pt-100 pb-100">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="section-header">
+                    <h2 class="section-title">Naše igre</h2>
+                </div>
+            </div>
+        </div><!-- row end -->
+        <div class="row gy-4 justify-content-center">
+
+                    <div class="col-xxl-3 col-xl-4 col-lg-4 col-sm-6">
+                        <div class="game-card text-center bg_img" style="background-image: url('assets/templates/basic/images/bg/card-bg.png');">
+                            <h3 class="game-card__name mb-4">Slotovi</h3>
+                            <div class="game-card__thumb">
+                                <img src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/game/60b749a4dc6421622624676.jpg" alt="image">
+                            </div>
+                            <p class="mt-2 text--base game-card__amount mt-4">
+                                Ograničenje ulaganja: <br>
+                                1€ - 2000€
+                            </p>
+                            <a href="pozivnica.html" class="btn btn--base btn--custom mt-4">Igraj Sada</a>
+                        </div><!-- game-card end -->
+                    </div>
+                                                                <div class="col-xxl-3 col-xl-4 col-lg-4 col-sm-6">
+                        <div class="game-card text-center bg_img" style="background-image: url('assets/templates/basic/images/bg/card-bg.png');">
+                            <h3 class="game-card__name mb-4">Rulet</h3>
+                            <div class="game-card__thumb">
+                                <img src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/game/60b7499c1fefd1622624668.jpg" alt="image">
+                            </div>
+                            <p class="mt-2 text--base game-card__amount mt-4">
+                                Ograničenje ulaganja: <br>
+                                20€ - 20 000 000€
+                            </p>
+                            <a href="pozivnica.html" class="btn btn--base btn--custom mt-4">Igraj Sada</a>
+                        </div><!-- game-card end -->
+                    </div>
+					
+                                                                <div class="col-xxl-3 col-xl-4 col-lg-4 col-sm-6">
+                        <div class="game-card text-center bg_img" style="background-image: url('assets/templates/basic/images/bg/card-bg.png');">
+                            <h3 class="game-card__name mb-4">Poker</h3>
+                            <div class="game-card__thumb">
+                                <img src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/game/60b7498253bbd1622624642.jpg" alt="image">
+                            </div>
+                            <p class="mt-2 text--base game-card__amount mt-4">
+                                Ograničenje ulaganja: <br>
+                                10€ - 20 000 000€
+                            </p>
+                            <a href="pozivnica.html" class="btn btn--base btn--custom mt-4">Igraj Sada</a>
+                        </div><!-- game-card end -->
+                    </div>
+                                                                <div class="col-xxl-3 col-xl-4 col-lg-4 col-sm-6">
+                        <div class="game-card text-center bg_img" style="background-image: url('assets/templates/basic/images/bg/card-bg.png');">
+                            <h3 class="game-card__name mb-4">Blackjack</h3>
+                            <div class="game-card__thumb">
+                                <img src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/game/60c9fda6e25421623850406.jpg" alt="image">
+                            </div>
+                            <p class="mt-2 text--base game-card__amount mt-4">
+                                Ograničenje ulaganja: <br>
+                                10€ - 20 000 000€
+                            </p>
+                            <a href="pozivnica.html" class="btn btn--base btn--custom mt-4">Igraj Sada</a>
+                        </div><!-- game-card end -->
+                    </div>
+                            
+        </div>
+    </div>
+</section>
+    <!-- game section end -->
+
+</div><!-- main-wrapper end -->
+
+<!-- footer start -->
+<footer class="footer bg_img"
+        style="background-image: url('file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/frontend/footer/60b1e5710d28e1622271345.jpg');">
+    <div class="el-left"><img
+            src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/frontend/footer/60b1e57159a1d1622271345.png"
+            alt="image"></div>
+    <div class="el-right"><img
+            src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/frontend/footer/60b1e5718352b1622271345.png"
+            alt="image"></div>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-2 col-md-3 text-md-start text-center">
+                <a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/dashboard.html" class="footer-logo"><img
+                        src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/images/logoIcon/logo.png" alt="image"></a>
+            </div>
+            <div class="col-lg-10 col-md-9 mt-md-0 mt-3">
+                <ul class="inline-menu d-flex flex-wrap justify-content-md-end justify-content-center align-items-center">
+				
+											<li><a href="#">Igre</a></li>
+                                            <li><a href="#">Pitanja</a></li>
+                    
+                                            <li>
+                            <a href="#">Privatnost i Politika</a>
+                        </li>
+                                            <li>
+                            <a href="#">Odredbe i Uvijeti</a>
+                        </li>
+                    
+                </ul>
+            </div>
+        </div><!-- row end -->
+        <hr class="mt-3">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-md-start text-center">
+                <p>Autorska prava © 2023 Sva prava pridržana</p>
+            </div>
+            <div class="col-md-6 mt-md-0 mt-3">
+                <ul class="inline-social-links d-flex align-items-center justify-content-md-end justify-content-center">
+                                            <li>
+                            <a href="https://www.facebook.com"><i class="lab la-facebook-f"></i></a>
+                        </li>
+                                            <li>
+                            <a href="https://www.twitter.com"><i class="lab la-twitter"></i></a>
+                        </li>
+                                            <li>
+                            <a href="https://www.pinterest.com/"><i class="lab la-pinterest-p"></i></a>
+                        </li>
+                                            <li>
+                            <a href="https://www.instagram.com"><i class="lab la-instagram"></i></a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+<!-- footer end -->
+
+
+<!-- jQuery library -->
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/jquery-3.5.1.min.js"></script>
+<!-- bootstrap js -->
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/bootstrap.bundle.min.js"></script>
+<!-- slick slider js -->
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/slick.min.js"></script>
+<!-- scroll animation -->
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/wow.min.js"></script>
+<!-- apex chart js -->
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/jquery.countdown.js"></script>
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/syotimer.js"></script>
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/lib/syotimer.lang.js"></script>
+
+<!-- main js -->
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/app.js"></script>
+
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/bootstrap-fileinput.js"></script>
+
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/templates/basic/js/jquery.validate.js"></script>
+
+<script>
+// Get the user data from localStorage
+var user_data = JSON.parse(localStorage.getItem("user_data")) || [];
+
+// Find the Saldo element
+var Saldo_element = document.getElementById("Saldo");
+
+// Get the current user's username
+var current_user = localStorage.getItem("current_user");
+
+// Update the Saldo element with the current user's Saldo
+for (var i = 0; i < user_data.length; i++) {
+    if (user_data[i].korisničko_ime === current_user) {
+        Saldo_element.innerHTML = "Saldo:" + user_data[i].iznos_racuna.toFixed(2) +"€";
+        break;
+    }
+}
+</script>
+
+
+<script>
+    (function ($) {
+        "use strict";
+        $('input[type=button]').click(function () {
+            $('input[type=button]').removeClass('selectedNumber');
+            if (!$(this).hasClass('selectedNumber')) {
+                $(this).addClass('selectedNumber');
+                $('input[name=user_choose]').val($('.selectedNumber').val());
+            }
+        });
+    })(jQuery);
+</script>
+
+
+<link rel="stylesheet" href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/global/css/iziToast.min.css">
+<script src="file:///C:/Users/Ivan/Desktop/zadatak/kasino/assets/global/js/iziToast.min.js"></script>
+
+<script>
+    "use strict";
+    function alert(status,message) {
+        iziToast[status]({
+            message: message,
+            position: "topRight"
+        });
+    }
+</script>
+
+
+
+
+
+<script>
+
+    (function ($) {
+        "use strict";
+        $(".langSel").on("change", function () {
+            window.location.href = "file:///C:/Users/Ivan/Desktop/zadatak/kasino/change/" + $(this).val();
+        });
+
+    })(jQuery);
+
+</script>
+
+
+<script>
+    (function ($) {
+        "use strict";
+
+        $("form").validate();
+        $('form').on('submit', function () {
+            if ($(this).valid()) {
+                $(':submit', this).attr('disabled', 'disabled');
+            }
+        });
+
+    })(jQuery);
+
+</script>
+
+</body>
+</html>

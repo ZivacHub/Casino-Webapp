@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="hr" itemscope itemtype="http://schema.org/WebPage">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title> Kasino - Prijava</title>
+<meta name="title" Content="Kasino - Prijava">
+    <meta name="description" content="Ima priču">
+    <meta name="keywords" content="kasino">
+    <link rel="shortcut icon" href="assets/images/logoIcon/favicon.png" type="image/x-icon">
+
+    
+    <link rel="apple-touch-icon" href="assets/images/logoIcon/logo.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Kasino - Prijava">
+    
+    <meta itemprop="name" content="Kasino - Prijava">
+    <meta itemprop="description" content="">
+    <meta itemprop="image" content="file:///C:/Users/Ivan/Desktop/zadatak/kasino/index.html/assets/images/seo/60dacca1d67ff1624951969.jpg">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ima priču">
+    <meta property="og:description" content="Ima priču">
+    <meta property="og:image" content="file:///C:/Users/Ivan/Desktop/zadatak/kasino/index.html/assets/images/seo/60dacca1d67ff1624951969.jpg"/>
+    <meta property="og:image:type" content="image/jpg" />
+        <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="315" />
+    <meta property="og:url" content="file:///C:/Users/Ivan/Desktop/zadatak/kasino/index.html/Prijava">
+    
+    <meta name="twitter:card" content="summary_large_image">
+
+<!-- bootstrap 5  -->
+    <link rel="stylesheet" href="assets/templates/basic/css/lib/bootstrap.min.css">
+    <!-- fontawesome 5  -->
+    <link rel="stylesheet" href="assets/templates/basic/css/all.min.css">
+    <!-- lineawesome font -->
+    <link rel="stylesheet" href="assets/templates/basic/css/line-awesome.min.css">
+    <link rel="stylesheet" href="assets/templates/basic/css/font-awesome.min.css">
+    <!-- slick slider css -->
+    <link rel="stylesheet" href="assets/templates/basic/css/lib/slick.css">
+    <!-- main css -->
+    <link rel="stylesheet" href="assets/templates/basic/css/main.css">
+
+    <link rel="stylesheet" href="assets/templates/basic/css/bootstrap-fileinput.css">
+    <link rel="stylesheet" href="assets/templates/basic/css/custom.css">
+
+    <link rel="stylesheet"
+          href="assets/templates/basic/css/color.php@color=&amp;secondColor=.css">
+
+    
+    </head>
+<body>
+<!-- preloader start -->
+<div class="preloader">
+    <div class="preloader__container">
+        <div class="preloader__box">
+            <img src="assets/templates/basic/images/elements/casino-board.png" alt="image">
+        </div>
+        <div class="preloader__roller">
+            <img src="assets/templates/basic/images/elements/round-roller.png" alt="image">
+        </div>
+    </div>
+</div>
+<!-- preloader end -->
+
+<div class="main-wrapper">
+    
+        <!-- account section start -->
+    <div class="account-section bg_img" style="background-image: url('assets/images/frontend/account/60b2117bea5951622282619.jpg');">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-xl-5 col-lg-6 col-md-8">
+                    <div class="account-wrapper text-center">
+                        <a href="file:///C:/Users/Ivan/Desktop/zadatak/kasino/index.html" class="account-logo">
+                          <img src="assets/images/logoIcon/logo.png" alt="image">
+                        </a>
+                        <h2 class="fw-bold mt-5">Prijava</h2>
+                        <form class="account-from mt-4 text-start" method="POST" action="prijava.html" onsubmit="return submitUserForm();">
+                            <input type="hidden" name="_token" value="DN1nxdr20iFcBFyPLBIcVPPVk0TrBDMPD9eR7HCB">
+                            <div class="form-group">
+                                <label for="Korisničko ime">Korisničko ime ili E-mail</label>
+                                <input type="text" id="Korisničko ime" name="Korisničko ime" autocomplete="off" class="form--control" placeholder="Korisničko ime ili E-mail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="Lozinka">Lozinka</label>
+                                <input type="Lozinka" name="Lozinka" id="Lozinka" autocomplete="off" class="form--control" placeholder="Lozinka">
+                            </div>
+                            <div class="form-group">
+                                                            </div>
+                            <div class="form-group">
+                                                            </div>
+                            <div class="form-group">
+                                <div class="checkbox">
+                                    <label><input type="checkbox"  name="remember" > Zapamti Me</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group mt-4">
+                                <button type="submit" id="recaptcha" class="btn btn--base btn--custom w-100" onclick="return submitUserForm();">Prijava</button>
+                            </div>
+                            <div class="text-center">
+                                <p>Nemaš račun? <a href="registracija.html" class="text--base">Stvori račun</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- account section end -->
+</div><!-- main-wrapper end -->
+
+<script>
+function submitUserForm() {
+    // Get the user data from localStorage
+    var user_data = JSON.parse(localStorage.getItem("user_data")) || [];
+    var restricted_users = JSON.parse(localStorage.getItem("restricted_users")) || [];
+    
+    // Get the input values
+    var korisnicko_ime = document.getElementById("Korisničko ime").value;
+    var lozinka = document.getElementById("Lozinka").value;
+    
+    // Check if the user exists in the user_data array
+    var user_exists = false;
+    for (var i = 0; i < user_data.length; i++) {
+        if ((user_data[i].korisničko_ime == korisnicko_ime || user_data[i].email == korisnicko_ime) && user_data[i].lozinka == lozinka) {
+            user_exists = true;
+            break;
+        }
+    }
+    
+    // Check if the user is in the restricted_users array
+    var is_restricted = false;
+    for (var i = 0; i < restricted_users.length; i++) {
+        if (restricted_users[i].korisničko_ime == korisnicko_ime || restricted_users[i].email == korisnicko_ime) {
+            is_restricted = true;
+            break;
+        }
+    }
+    
+    // If the user is banned, display an error message
+    if (is_restricted) {
+        notify("error","Vaš račun je blokiran i ne možete se prijaviti sa njim.");
+    }
+    // If the user exists, redirect to dashboard.html and store the current user's username in localStorage
+    if (user_exists) {
+        localStorage.setItem("current_user", korisnicko_ime);
+        window.location.href = "file:///C:/Users/Ivan/Desktop/zadatak/kasino/user/dashboard.html";
+    } else {
+        notify("error","Neispravno korisničko ime ili lozinka");
+    }
+    
+    // Return false to prevent the form from submitting
+    return false;
+}
+</script>
+
+<script>
+    "use strict";
+    function notify(status,message) {
+        iziToast[status]({
+            message: message,
+            position: "topRight"
+        });
+    }
+</script>
+
+<!-- jQuery library -->
+<script src="assets/templates/basic/js/lib/jquery-3.5.1.min.js"></script>
+<!-- bootstrap js -->
+<script src="assets/templates/basic/js/lib/bootstrap.bundle.min.js"></script>
+<!-- slick slider js -->
+<script src="assets/templates/basic/js/lib/slick.min.js"></script>
+<!-- scroll animation -->
+<script src="assets/templates/basic/js/lib/wow.min.js"></script>
+<!-- apex chart js -->
+<script src="assets/templates/basic/js/lib/jquery.countdown.js"></script>
+<!-- main js -->
+<script src="assets/templates/basic/js/app.js"></script>
+
+<link rel="stylesheet" href="assets/global/css/iziToast.min.css">
+<script src="assets/global/js/iziToast.min.js"></script>
+
+
+</body>
+</html>
